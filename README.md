@@ -1,6 +1,6 @@
 # Mayank Sekhar
 
-**Cloud security architect and DevSecOps lead. 12 years securing AWS estates, now contributing upstream to runtime detection, software supply chain integrity and AI agent security.**
+**Principal AI Security Engineer. 12 years securing AWS estates, now contributing upstream to runtime detection, software supply chain integrity and AI agent security.**
 
 [thinkwerke.com](https://thinkwerke.com) · [GitHub](https://github.com/mayanksekhar)
 
