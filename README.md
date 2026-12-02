@@ -2,7 +2,7 @@
 
 **Principal AI Security Engineer. 12 years securing AWS estates, now contributing upstream to runtime detection, software supply chain integrity and AI agent security.**
 
-[thinkwerke.com](https://thinkwerke.com) · [GitHub](https://github.com/mayanksekhar)
+[thinkwerke.com](https://thinkwerke.com) · [GitHub](https://github.com/mayanksekhar) · [GitLab](https://gitlab.com/mayanksekhar)
 
 Status as of 2 December 2026.
 
